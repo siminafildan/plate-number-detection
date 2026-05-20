@@ -1,0 +1,8 @@
+.venv/
+dataset/
+*.pt
+rezultat_final.jpg
+.idea/
+__pycache__/
+dataset.zip
+runs/

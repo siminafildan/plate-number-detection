@@ -1,0 +1,8 @@
+path: dataset  # Numele folderului tău principal din imagine
+
+train: train/images  # Calea relativă către pozele de antrenare
+val: val/images      # Calea relativă către pozele de validare
+test: test/images    # Calea relativă către pozele de test
+
+names:
+  0: plate
