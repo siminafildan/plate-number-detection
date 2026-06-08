@@ -7,7 +7,7 @@ model = YOLO('best.pt')
 reader = easyocr.Reader(['en'])
 
 # 2. Încărcăm poza din calculator
-cale_poza = r'New folder/dataset/test/images/rb_IMG_20240813_111705_jpg.rf.035ace6d4cd67c7832ba945ec419e332.jpg'
+cale_poza = r'New folder/dataset/test/images/masina_alba.webp'
 imagine = cv2.imread(cale_poza)
 
 if imagine is None:
