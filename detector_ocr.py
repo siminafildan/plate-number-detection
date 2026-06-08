@@ -2,7 +2,7 @@ import cv2
 from ultralytics import YOLO
 import easyocr
 
-# 1. Inițializăm modelele (Varianta simplă și sfântă)
+# 1. Inițializăm modelele
 model = YOLO('best.pt')
 reader = easyocr.Reader(['en'])
 
